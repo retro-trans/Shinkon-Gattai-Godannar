@@ -1,0 +1,22 @@
+# game disc, builds, saves
+*.bin
+*.cue
+*.iso
+*.chd
+*.xdelta
+*.p2s
+*.ps2
+incoming/
+work/output/
+# extracted game data and Japanese script text: never commit (AGENTS.md)
+work/source/
+# made by the tools
+work/emu/
+work/gfx/
+work/font/
+work/playtests/
+tools/lzs.dll
+tools/xdelta3.exe
+# working translation files; commit the .en.json copies (tools/strip_jp.py)
+work/translation/en/**/*.txt
+__pycache__/

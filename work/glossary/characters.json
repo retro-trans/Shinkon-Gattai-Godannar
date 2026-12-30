@@ -1,0 +1,226 @@
+[
+ {
+  "ja": "猿渡ゴオ",
+  "en": "Goh Saruwatari",
+  "gender": "male",
+  "role": "Pilot of Godannar, Dannar Base ace, Anna's husband",
+  "voice": "Blunt hothead, rough speech, tender with Anna",
+  "source": "https://en.wikipedia.org/wiki/Godannar"
+ },
+ {
+  "ja": "葵杏奈",
+  "en": "Anna Aoi",
+  "gender": "female",
+  "role": "Goh's teenage wife; pilot of Neo/Go Okusaer. Calls him \"Goh-chin\"",
+  "voice": "Bright, stubborn, quick to banter",
+  "source": "https://en.wikipedia.org/wiki/Godannar"
+ },
+ {
+  "ja": "藤村静流",
+  "en": "Shizuru Fujimura",
+  "gender": "female",
+  "role": "Dannar Base pilot (Club Mariner, Core Gunner)",
+  "voice": "Composed, dry, older-sister tone",
+  "source": "https://en.wikipedia.org/wiki/Godannar"
+ },
+ {
+  "ja": "光司鉄也",
+  "en": "Tetsuya Kouji",
+  "gender": "male",
+  "role": "Called Kouji (surname). Regular pilot of G-Gunner; devoted to Shizuru",
+  "voice": "Loud, slangy, over-eager",
+  "source": "https://en.wikipedia.org/wiki/Godannar"
+ },
+ {
+  "ja": "葵霧子",
+  "en": "Kiriko Aoi",
+  "gender": "female",
+  "role": "Commander of Dannar Base, Anna's mother",
+  "voice": "Tough, sardonic, folksy",
+  "source": "https://en.wikipedia.org/wiki/Godannar"
+ },
+ {
+  "ja": "影丸",
+  "en": "Kagemaru",
+  "gender": "male",
+  "role": "Deputy commander, gives the briefings",
+  "voice": "Clipped military",
+  "source": "https://en.wikipedia.org/wiki/Godannar"
+ },
+ {
+  "ja": "葵竜也",
+  "en": "Tatsuya Aoi",
+  "gender": "male",
+  "role": "Scientist, Kiriko's husband, designer of Godannar",
+  "voice": "Calm, formal",
+  "source": "https://en.wikipedia.org/wiki/Godannar"
+ },
+ {
+  "ja": "ミラ・アッカーマン",
+  "en": "Mira Ackerman",
+  "gender": "female",
+  "role": "Goh's former partner, long thought dead (wiki: \"Milla\")",
+  "voice": "Gentle, regretful",
+  "source": "https://en.wikipedia.org/wiki/Godannar"
+ },
+ {
+  "ja": "マックス",
+  "en": "Max",
+  "gender": "male",
+  "role": "Goh's former comrade; infected by the Insania Virus",
+  "voice": "Bitter; CAPITALS once possessed",
+  "source": "https://en.wikipedia.org/wiki/Godannar"
+ },
+ {
+  "ja": "ルウ・ルー",
+  "en": "Lou Roux",
+  "gender": "female",
+  "role": "Girl from Cosmo Base, pilot of Cosmo Diver; heroine of the Tale of Sorrow",
+  "voice": "Serious, vulnerable, growing resolve",
+  "source": "https://en.wikipedia.org/wiki/Godannar"
+ },
+ {
+  "ja": "剣",
+  "en": "Ken",
+  "gender": "male",
+  "role": "Rogue hunter, pilot of Blade Gainer",
+  "voice": "Archaic, terse, proud",
+  "source": "https://en.wikipedia.org/wiki/Godannar"
+ },
+ {
+  "ja": "ローザ",
+  "en": "Rosa",
+  "gender": "female",
+  "role": "Ken's lost partner",
+  "voice": "only mentioned",
+  "source": "game script"
+ },
+ {
+  "ja": "コナミ",
+  "en": "Konami Sasagure",
+  "gender": "female",
+  "role": "Operator at Dannar Base",
+  "voice": "Energetic, professional",
+  "source": "https://en.wikipedia.org/wiki/Godannar"
+ },
+ {
+  "ja": "モモチー",
+  "en": "Momoko \"Momochi\" Momozono",
+  "gender": "female",
+  "role": "Operator at Dannar Base",
+  "voice": "Polite, soft",
+  "source": "https://en.wikipedia.org/wiki/Godannar"
+ },
+ {
+  "ja": "シャドウ",
+  "en": "Shadow Dunaway",
+  "gender": "female",
+  "role": "Genesister pilot, North America Base",
+  "voice": "Cool, commanding",
+  "source": "https://en.wikipedia.org/wiki/Godannar"
+ },
+ {
+  "ja": "ルナ",
+  "en": "Luna",
+  "gender": "female",
+  "role": "Genesister pilot, Shadow's partner",
+  "voice": "Teasing, affectionate",
+  "source": "https://en.wikipedia.org/wiki/Godannar"
+ },
+ {
+  "ja": "モウカク",
+  "en": "Moukaku",
+  "gender": "male",
+  "role": "Goddiner pilot, Dino Base",
+  "voice": "Boisterous warrior",
+  "source": "https://en.wikipedia.org/wiki/Godannar"
+ },
+ {
+  "ja": "シュクユウ",
+  "en": "Shukuyu",
+  "gender": "female",
+  "role": "Goddiner pilot, Moukaku's wife",
+  "voice": "Sensible, admiring",
+  "source": "https://en.wikipedia.org/wiki/Godannar"
+ },
+ {
+  "ja": "ナイト",
+  "en": "Knight Valentine",
+  "gender": "male",
+  "role": "Dragliner pilot, Union Base",
+  "voice": "Smooth playboy",
+  "source": "https://en.wikipedia.org/wiki/Godannar"
+ },
+ {
+  "ja": "エリス",
+  "en": "Ellis Valentine",
+  "gender": "female",
+  "role": "Dragliner pilot, Knight's sister (\"Brother\")",
+  "voice": "Exasperated, caring",
+  "source": "https://en.wikipedia.org/wiki/Godannar"
+ },
+ {
+  "ja": "エカテリーナ",
+  "en": "Ekaterina",
+  "gender": "female",
+  "role": "Volspina pilot",
+  "voice": "Haughty noblewoman",
+  "source": "https://en.wikipedia.org/wiki/Godannar"
+ },
+ {
+  "ja": "ククラチョフ",
+  "en": "Kukrachyov",
+  "gender": "male",
+  "role": "Volspina pilot, serves Ekaterina",
+  "voice": "Humble, formal",
+  "source": "https://en.wikipedia.org/wiki/Godannar"
+ },
+ {
+  "ja": "さくら",
+  "en": "Sakura Takaya",
+  "gender": "female",
+  "role": "Anna's classmate",
+  "voice": "Snappy",
+  "source": "https://en.wikipedia.org/wiki/Godannar"
+ },
+ {
+  "ja": "ひな",
+  "en": "Hina Sugiura",
+  "gender": "female",
+  "role": "Anna's classmate, always dieting",
+  "voice": "Goofy",
+  "source": "https://en.wikipedia.org/wiki/Godannar"
+ },
+ {
+  "ja": "けい",
+  "en": "Kei Shino",
+  "gender": "female",
+  "role": "Anna's classmate",
+  "voice": "Sarcastic",
+  "source": "https://en.wikipedia.org/wiki/Godannar"
+ },
+ {
+  "ja": "池山田・土田・清水",
+  "en": "Ikeyamada, Tsuchida, Shimizu",
+  "gender": "male",
+  "role": "Anna's challengers in After-School Battle",
+  "voice": "Self-important schoolboys",
+  "source": "game script"
+ },
+ {
+  "ja": "猿渡忍",
+  "en": "Shinobu Saruwatari",
+  "gender": "female",
+  "role": "Goh's sister; named in the credits only",
+  "voice": "-",
+  "source": "https://en.wikipedia.org/wiki/Godannar"
+ },
+ {
+  "ja": "神父",
+  "en": "Priest",
+  "gender": "male",
+  "role": "Performs the wedding",
+  "voice": "Ceremonial",
+  "source": "game script"
+ }
+]

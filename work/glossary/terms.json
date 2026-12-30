@@ -1,0 +1,209 @@
+{
+ "policy": [
+  "Honorifics kept (Shizuru-san, Saruwatari-san, Goh-chin); -chan dropped by the operators",
+  "Possessed or berserk speech (katakana) in CAPITALS",
+  "Game codes: Kagemaru, Kiriko etc. as in the name plates"
+ ],
+ "terms": [
+  {
+   "ja": "愛の物語",
+   "en": "Tale of Love",
+   "note": "route"
+  },
+  {
+   "ja": "哀の物語",
+   "en": "Tale of Sorrow",
+   "note": "route; the original puns on two characters both read \"ai\""
+  },
+  {
+   "ja": "放課後バトル",
+   "en": "After-School Battle",
+   "note": "mode"
+  },
+  {
+   "ja": "協力対戦",
+   "en": "Co-op Versus",
+   "note": "mode"
+  },
+  {
+   "ja": "ミニロボ",
+   "en": "Mini-Robo",
+   "note": "mode"
+  },
+  {
+   "ja": "ゴーダンナー",
+   "en": "Godannar",
+   "note": "machine"
+  },
+  {
+   "ja": "ネオオクサー",
+   "en": "Neo Okusaer",
+   "note": "machine"
+  },
+  {
+   "ja": "ゴーオクサー",
+   "en": "Go Okusaer",
+   "note": "machine"
+  },
+  {
+   "ja": "コアガンナー",
+   "en": "Core Gunner",
+   "note": "machine"
+  },
+  {
+   "ja": "Gガンナー",
+   "en": "G-Gunner",
+   "note": "machine"
+  },
+  {
+   "ja": "クラブマリナー",
+   "en": "Club Mariner",
+   "note": "machine"
+  },
+  {
+   "ja": "コスモダイバー",
+   "en": "Cosmo Diver",
+   "note": "machine"
+  },
+  {
+   "ja": "ブレイドガイナー",
+   "en": "Blade Gainer",
+   "note": "machine"
+  },
+  {
+   "ja": "ジェネシスター",
+   "en": "Genesister",
+   "note": "machine"
+  },
+  {
+   "ja": "ゴッドダイナー",
+   "en": "Goddiner",
+   "note": "machine"
+  },
+  {
+   "ja": "ドラグライナー",
+   "en": "Dragliner",
+   "note": "machine"
+  },
+  {
+   "ja": "ヴァルスピナー",
+   "en": "Volspina",
+   "note": "machine"
+  },
+  {
+   "ja": "ジェットボーイ",
+   "en": "Jet Boy",
+   "note": "carrier machine"
+  },
+  {
+   "ja": "トップライナー",
+   "en": "Top Liner",
+   "note": "machine (test menu)"
+  },
+  {
+   "ja": "ツインドライブモード",
+   "en": "Twin Drive Mode",
+   "note": "combined form"
+  },
+  {
+   "ja": "ドライブチェンジ",
+   "en": "Drive Change",
+   "note": "combination call"
+  },
+  {
+   "ja": "プラズマドライブ",
+   "en": "Plasma Drive",
+   "note": "attack"
+  },
+  {
+   "ja": "ハートブレイカー",
+   "en": "Heart Breaker",
+   "note": "attack"
+  },
+  {
+   "ja": "ソウルドライブ",
+   "en": "Soul Drive",
+   "note": "gauge/attack"
+  },
+  {
+   "ja": "デスストラッシュ",
+   "en": "Death Strash",
+   "note": "Ken's attack; spelling is the series' own"
+  },
+  {
+   "ja": "擬態獣",
+   "en": "Mimetic Beast",
+   "note": "enemy"
+  },
+  {
+   "ja": "融合獣",
+   "en": "Fusion Beast",
+   "note": "enemy"
+  },
+  {
+   "ja": "進化獣",
+   "en": "Evolved Beast",
+   "note": "final enemy"
+  },
+  {
+   "ja": "インサニア・ウィルス",
+   "en": "Insania Virus",
+   "note": "disease"
+  },
+  {
+   "ja": "狂態化",
+   "en": "go berserk",
+   "note": "effect of the virus"
+  },
+  {
+   "ja": "メナージュ・ゼロ",
+   "en": "Menage Zero",
+   "note": "order to destroy a rogue pilot"
+  },
+  {
+   "ja": "コミッショナーズ",
+   "en": "Commissioners",
+   "note": "governing body"
+  },
+  {
+   "ja": "奇岩島",
+   "en": "Kigan Island",
+   "note": "place"
+  },
+  {
+   "ja": "クロロニウム",
+   "en": "chloronium",
+   "note": "ore"
+  },
+  {
+   "ja": "第三京浜",
+   "en": "Third Keihin",
+   "note": "place"
+  },
+  {
+   "ja": "ダンナーベース",
+   "en": "Dannar Base",
+   "note": "place"
+  },
+  {
+   "ja": "コスモベース",
+   "en": "Cosmo Base",
+   "note": "place"
+  },
+  {
+   "ja": "ダイノベース",
+   "en": "Dino Base",
+   "note": "place"
+  },
+  {
+   "ja": "ユニオンベース",
+   "en": "Union Base",
+   "note": "place"
+  },
+  {
+   "ja": "北アメリカベース",
+   "en": "North America Base",
+   "note": "place"
+  }
+ ]
+}
