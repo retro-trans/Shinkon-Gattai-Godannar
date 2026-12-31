@@ -8,7 +8,7 @@ from afs import AFS
 from psxwrite import Writer
 from psxdisc import Disc
 R=pac.R; S=pac.SRC; ORIG=R+'/Shinkon Gattai Godannar!! (Japan).bin'
-VER='0.1.1'
+VER='0.8.0'
 LBA={'BOOT.PAC':24,'DATA.AFS':1880,'SFD.AFS':183424,'SLPS_203.80':263693}
 nop=0
 PATCH=[ # address, original word, new word, why

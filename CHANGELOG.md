@@ -1,5 +1,8 @@
 # Change log
 
+## 0.8.0 - 2026-12-31
+First public release. The disc is identical to test build 0.1.1; only the version number changed.
+
 ## 0.1.1 - 2026-12-30
 - Machine selection: robot names stay on one line inside their black band. Before, two-word names and "TWIN DRIVE MODE" covered the pictures.
 - New tool `tools/ptest.py` for playtests with their own memory card. Report of the first playtest: `docs/PLAYTEST.md`.

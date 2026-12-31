@@ -14,7 +14,7 @@ The parts that most need a player are listed under [Status](#status).
 
 ## Play it
 
-**No patch has been published yet.** The current build is v0.1.1, and there is no release to download. The build covers:
+The latest release is **[v0.8.0](https://github.com/retro-trans/Shinkon-Gattai-Godannar/releases/tag/v0.8.0)**, the first public one. It covers:
 
 - All dialogue and messages: 1,180 text records. That is both story routes, After-School Battle, battle and victory lines, and system
   and memory card messages.
@@ -26,13 +26,14 @@ The parts that most need a player are listed under [Status](#status).
 
 ### Apply
 
-The patch is made for this disc and no other:
+The easiest way is [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest). Open **Automatic**, click
+**Refresh catalog**, select your Japanese `.bin` or CHD, choose **Latest** and click **Patch**. Or patch it yourself:
 
 | Platform | Edition | Required input | Patch |
 | --- | --- | --- | --- |
-| PlayStation 2 (CD) | Original (SLPS-20380) | Japanese disc as one raw `.bin` (2352 bytes per sector) | `Godannar_EN_v0.1.1.xdelta` (not published yet) |
+| PlayStation 2 (CD) | Original (SLPS-20380) | Japanese disc as one raw `.bin` (2352 bytes per sector) | [`Godannar_EN_v0.8.0.xdelta`](https://github.com/retro-trans/Shinkon-Gattai-Godannar/releases/download/v0.8.0/Godannar_EN_v0.8.0.xdelta) |
 
-Your Japanese `.bin` must match these values:
+The patch refuses any other disc. Your Japanese `.bin` must match these values:
 
 | | |
 | --- | --- |
@@ -43,13 +44,13 @@ Your Japanese `.bin` must match these values:
 
 Use Delta Patcher, or xdelta3 on the command line:
 
-    xdelta3 -d -s "Shinkon Gattai Godannar!! (Japan).bin" Godannar_EN_v0.1.1.xdelta Godannar_EN_v0.1.1.bin
+    xdelta3 -d -s "Shinkon Gattai Godannar!! (Japan).bin" Godannar_EN_v0.8.0.xdelta Godannar_EN_v0.8.0.bin
 
-The result must have the SHA-1 `c9eee7aec49707e1f4b0cb504c0bff37c5917a6e`. To play it, copy your Japanese `.cue`, put the new `.bin` name
-in it, and open the `.cue`.
+The result must have the SHA-1 `c9eee7aec49707e1f4b0cb504c0bff37c5917a6e`. Put `Godannar_EN_v0.8.0.cue`
+from the release next to it and open the `.cue`.
 
 **Start the patched game from a cold boot and load a memory card save.** Emulator save states from another version keep the old program
-in memory. Memory card saves carry over from v0.1.0 to v0.1.1. Saves made with the Japanese version have not been tested.
+in memory. Back up your memory card: saves made with the Japanese version have not been tested.
 
 ## Check the translation
 
@@ -82,7 +83,7 @@ python tools/package.py            # make the xdelta patch and test it
 python tools/strip_jp.py           # update the JSON files before a commit
 ```
 
-With no edits, this gives exactly the v0.1.1 disc above. The font has Latin letters and a few accented ones (é è à ä ö ü ç É). Other
+With no edits, this gives exactly the v0.8.0 disc above. The font has Latin letters and a few accented ones (é è à ä ö ü ç É). Other
 letters must be added in `tools/font.py`.
 
 ## What is here
@@ -95,7 +96,7 @@ letters must be added in `tools/font.py`.
 | [docs/MOVIES.md](docs/MOVIES.md) | the movies and their subtitles |
 | [docs/HARDWARE.md](docs/HARDWARE.md) | changes that could matter on a real console |
 | [docs/COVERAGE.md](docs/COVERAGE.md) | what is translated, what has been tested, and doubtful wording |
-| [docs/PLAYTEST.md](docs/PLAYTEST.md) | report of the v0.1.1 playtest |
+| [docs/PLAYTEST.md](docs/PLAYTEST.md) | report of the last playtest |
 | [tools/](tools) | extraction, build, checking, patch and playtest tools |
 | [work/translation/en/](work/translation/en) | the English translation, movie subtitles and staff roll |
 | [work/glossary/](work/glossary) | names and terms |
@@ -151,8 +152,9 @@ by Adobe. Character names follow [Wikipedia](https://en.wikipedia.org/wiki/Godan
 | Human proofreading | not started. The script has had machine passes for accuracy, editing and proofreading |
 | Playtesting | all 30 story stages and every mode started, in PCSX2 only and with cheats to win the battles |
 
-**Played in English:** all 30 stages of both story routes on v0.1.0, with both endings and the staff roll. On v0.1.1, Tale of Love
-stages 2 and 3 and the other modes were played again; only robot name pictures changed between the two builds.
+**Played in English:** all 30 stages of both story routes on test build v0.1.0, with both endings and the staff roll. On v0.1.1, Tale of
+Love stages 2 and 3 and the other modes were played again; only robot name pictures changed between those two. v0.8.0 is the same disc
+as v0.1.1.
 
 **Not tested yet:** a normal playthrough without cheats, two-player matches, the messages for newly unlocked content, a full or damaged
 memory card, and anything on a real PlayStation 2. On a real console, check the movies first.

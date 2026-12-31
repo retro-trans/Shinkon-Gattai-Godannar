@@ -1,6 +1,6 @@
-# Coverage of build 0.1.1
+# Coverage of build 0.8.0
 
-Build sha1 `c9eee7aec49707e1f4b0cb504c0bff37c5917a6e`, from the original image `991d80ddea9e414d16b582485d825ee33cfcfcd0`.
+The same disc as test build 0.1.1, sha1 `c9eee7aec49707e1f4b0cb504c0bff37c5917a6e`, from the original image `991d80ddea9e414d16b582485d825ee33cfcfcd0`.
 
 ## Translation
 

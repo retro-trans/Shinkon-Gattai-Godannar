@@ -8,7 +8,7 @@ The screenshots are kept outside the repository because they show the game's art
 | --- | --- |
 | Game | Shinkon Gattai Godannar!! (PS2, SLPS-20380), English |
 | First build | v0.1.0, sha1 `081e949b800431e63161854e1b17216daf5fc4ff` |
-| Fixed build | v0.1.1, sha1 `c9eee7aec49707e1f4b0cb504c0bff37c5917a6e` |
+| Fixed build | v0.1.1, sha1 `c9eee7aec49707e1f4b0cb504c0bff37c5917a6e`, released as v0.8.0 |
 | Emulator | [headless PCSX2 fork](https://github.com/headless-emu/pcsx2), BIOS scph10000, no window, no sound output |
 | Command | `py -3.11 tools/ptest.py work/playtests/RUN NAME [-l STATE] [-i IMAGE] CMD...` (commands are explained at the top of the file) |
 | Controls | START confirms and skips scenes, Cross cancels, directions move; square, triangle, circle, L1, R1 fight |
